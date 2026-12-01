@@ -10,6 +10,16 @@ base {
     archivesName = project.archives_base_name
 }
 
+sourceSets {
+    main {
+        java {
+            srcDir 'src/main/java'
+            exclude '**/WorldVisionClient.java'
+            exclude '**/WorldVisionInitializer.java'
+        }
+    }
+}
+
 repositories {
     mavenCentral()
     maven { url = 'https://maven.fabricmc.net/' }
