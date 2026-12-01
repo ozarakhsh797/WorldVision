@@ -17,9 +17,9 @@ public final class InputHandler {
         toggleGlove = KeyBindingHelper.registerKeyBinding(new KeyBinding(
                 "key.worldvision.toggle_glove",
                 InputUtil.Type.KEYSYM,
-                GLFW.GLFW_KEY_V,
+                GLFW.GLFW_KEY_L,
                 "category.worldvision"
-        ));
+       ));
 
         ClientTickEvents.END_CLIENT_TICK.register(client -> {
             if (toggleGlove.wasPressed()) {
