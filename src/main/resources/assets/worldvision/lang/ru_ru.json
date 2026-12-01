@@ -9,5 +9,7 @@
   "worldvision.menu.glove": "Перчатка",
   "worldvision.menu.settings": "Настройки",
   "worldvision.status.ready": "Система готова",
+  "key.worldvision.toggle_glove": "Включить или выключить перчатку",
+  "category.worldvision": "WorldVision",
   "worldvision.status.server_only": "Только локальный режим"
 }
