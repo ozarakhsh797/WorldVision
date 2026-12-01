@@ -10,6 +10,8 @@
   "worldvision.menu.settings": "Настройки",
   "worldvision.status.ready": "Система готова",
   "key.worldvision.toggle_glove": "Включить или выключить перчатку",
+  "key.worldvision.select_point": "Выбрать точку области",
+  "key.worldvision.cancel_selection": "Отменить выбор области",
   "category.worldvision": "WorldVision",
   "worldvision.status.server_only": "Только локальный режим"
 }
