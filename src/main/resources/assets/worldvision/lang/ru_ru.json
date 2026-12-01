@@ -1,0 +1,13 @@
+{
+  "worldvision.name": "WorldVision",
+  "worldvision.motto": "Сканируй. Копируй. Создавай.",
+  "worldvision.menu.title": "WorldVision",
+  "worldvision.menu.scanner": "Сканер",
+  "worldvision.menu.blueprints": "Мои схемы",
+  "worldvision.menu.hologram": "Голограмма",
+  "worldvision.menu.ghost_building": "Голографическое строительство",
+  "worldvision.menu.glove": "Перчатка",
+  "worldvision.menu.settings": "Настройки",
+  "worldvision.status.ready": "Система готова",
+  "worldvision.status.server_only": "Только локальный режим"
+}

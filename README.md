@@ -1,2 +1,50 @@
 # WorldVision
-Client-side WorldVision mod for Minecraft 1.21.11
+
+Клиентский мод Minecraft **WorldVision** для Minecraft Java Edition 1.21.11 и Fabric.
+
+> Сканируй. Копируй. Создавай.
+
+## Текущий этап
+
+В репозитории подготовлена основа проекта: Gradle, Loom, Fabric Loader, Fabric API, метаданные мода и русская локализа��ия. Запуск и компиляция еще не проверены в этом окружении.
+
+## Требования
+
+- JDK 21
+- Minecraft 1.21.11
+- Fabric Loader 0.18.1
+- Fabric API 0.141.6+1.21.11
+- Gradle Wrapper 8.14.3
+- Fabric Loom 1.14
+
+## Сборка
+
+```bash
+./gradlew clean build
+```
+
+На Windows:
+
+```bat
+gradlew.bat clean build
+```
+
+Готовый JAR будет находиться в `build/libs/`.
+
+## Запуск
+
+Используйте конфигурацию Gradle `runClient`:
+
+```bash
+./gradlew runClient
+```
+
+## Безопасность
+
+Первая реализация не изменяет мир, не отправляет специальные сетевые пакеты и не устанавливает настоящие предметы.
+
+## Известные ограничения
+
+- Перчатка, сканирование, схемы и голограммы пока не реализованы.
+- Версии Loom/Yarn/API должны быть окончательно подтверждены локальной загрузкой Loom.
+- Sodium не проверялся.

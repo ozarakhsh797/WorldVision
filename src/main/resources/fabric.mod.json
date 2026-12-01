@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "id": "worldvision",
+  "version": "${version}",
+  "name": "WorldVision",
+  "description": "Сканируй. Копируй. Создавай.",
+  "authors": ["ozarakhsh797"],
+  "license": "MIT",
+  "environment": "client",
+  "entrypoints": {
+    "client": ["ru.ozarakhsh.worldvision.WorldVisionClient"]
+  },
+  "depends": {
+    "fabricloader": ">=0.18.1",
+    "minecraft": "~1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
